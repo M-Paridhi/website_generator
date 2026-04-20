@@ -1,4 +1,4 @@
-# AutoMETHic-Web 🤖→🌐
+# AutoMETHic-Web
 
 > **Natural language → live website in under 60 seconds**
 > A 5-agent LangGraph pipeline that designs, codes, debugs, and deploys full web apps from a single prompt.
